@@ -2,12 +2,13 @@
 
 ## الأدوات
 
-**ComfyUI**: توليد صور بالذكاء الاصطناعي، وبتديك تحكم كامل في كل خطوة. https://github.com/comfyanonymous/ComfyUI
-**Stable Diffusion WebUI**: نفس التوليد بس بواجهة أبسط لو انت لسه بتبدأ. https://github.com/AUTOMATIC1111/stable-diffusion-webui
-**rembg**: بتشيل خلفية الصورة وتخليها شفافة. https://github.com/danielgatis/rembg
-**GIMP**: تعديل الصور، بديل فوتوشوب. https://www.gimp.org
-**Inkscape**: رسم الفيكتور والشعارات. https://inkscape.org
-**Krita**: رسم رقمي. https://krita.org
+- **ComfyUI**: توليد صور بالذكاء الاصطناعي، وبتديك تحكم كامل في كل خطوة. https://github.com/comfyanonymous/ComfyUI
+- **Stable Diffusion WebUI**: نفس التوليد بس بواجهة أبسط لو انت لسه بتبدأ.
+  https://github.com/AUTOMATIC1111/stable-diffusion-webui
+- **rembg**: بتشيل خلفية الصورة وتخليها شفافة. https://github.com/danielgatis/rembg
+- **GIMP**: تعديل الصور، بديل فوتوشوب. https://www.gimp.org
+- **Inkscape**: رسم الفيكتور والشعارات. https://inkscape.org
+- **Krita**: رسم رقمي. https://krita.org
 
 ## القوالب الجاهزة
 
